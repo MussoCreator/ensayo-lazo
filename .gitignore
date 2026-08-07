@@ -1,0 +1,8 @@
+# El diff que produce el lazo es lo que revisa una persona. Un `.pyc` versionado
+# aparecería ahí como ruido —o peor, como un cambio que el modelo no hizo— y
+# ensuciaría justo la única salida que este repositorio existe para observar.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
